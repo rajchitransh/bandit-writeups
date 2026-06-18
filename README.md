@@ -1,4 +1,4 @@
-My solutions and notes from OverTheWire Bandit — a wargame that teaches Linux fundamentals.
+My solutions and notes from OverTheWire Bandit, a wargame that teaches Linux fundamentals.
 ## Progress
 - Level 0 ✅ — SSH basics
 - Level 1 ✅ — Special character filenames  
